@@ -5,9 +5,11 @@ Surya Prakash Reddy Mandalreddy
 
 [**Two-page summary**](presentation/Project_Summary.pdf)  ·  [**Six-slide presentation**](presentation/TEM_Analysis.pptx)  ·  [**92 predictions**](predictions.csv)  ·  [**Run the code**](#reproduce-the-92-predictions)
 
-**How can a lattice measurement be accurate to 0.003 Å and still identify the wrong crystal?** That happened when the V2 spot-matching algorithm confused gold with strontium titanate. The V3 classifier recovered the correct material. Across 420 simulated patterns it identified **324 correctly, up from 252 in V2**.
+**Which lens settings produced this image? Which crystal produced this pattern?** The Python pipeline estimates defocus, twofold astigmatism and its axis from 60 TEM images. It identifies gold, silicon or strontium titanate and estimates the lattice parameter from 32 diffraction patterns.
 
-The [organizer’s challenge](https://github.com/Advanced-EM/TEM-view-hackathon-2026/tree/8cc3755640e0c2b881a4c56113390a2a989ed2cc/challenges/03-analysis-ground-truth) also asks for the objective lens settings behind 60 noisy and noise-free images. For both tasks, the code predicts what the microscope should record, compares it with the data and flags weak matches.
+The [challenge organizers](https://github.com/Advanced-EM/TEM-view-hackathon-2026/tree/8cc3755640e0c2b881a4c56113390a2a989ed2cc/challenges/03-analysis-ground-truth) hold the 92 reference answers. The scores below come from separate simulations with known settings.
+
+**[Two workflows and results](#how-accurate-are-the-two-methods)** · [Illustrated walkthrough](report/walkthrough/WALKTHROUGH.md) · [Timed video script](presentation/Video_Script.pdf)
 
 ## What happens when the operator changes focus?
 
@@ -35,13 +37,11 @@ At 50 electrons per pixel, shifting only defocus by 5 nm **more than doubled the
 
 On 120 simulated wrong-field controls the hybrid rejected every incorrect field. [Inspect routing, fitted offsets and residuals for each case](local_predictions/report_hybrid_v3_v3_pooled.csv).
 
-## Why the earlier classifier called gold SrTiO₃
+## Which crystal fits the diffraction pattern?
 
-| Simulated gold on carbon at 800 mm | One pattern, two plausible crystal structures |
+| Simulated gold on carbon at 800 mm | Two crystal candidates |
 |:---:|:---|
-| <img src="figures/gold.png" width="265" alt="Diffraction pattern of simulated gold on carbon"> | **Known lattice parameter** 3.9821 Å<br><br>**V2** chose SrTiO₃ at 3.9847 Å. The lattice error was just 0.0026 Å.<br><br>**V3** found nearly identical trial values for Au (3.9883 Å) and SrTiO₃ (3.9890 Å). It chose **Au** and refined the estimate to **3.9827 Å**. |
-
-A longer list of possible reflections gave SrTiO₃ more chances to match background speckle. The [new classifier](temctf/diff3.py) compares how well each candidate explains the entire set of observations. [Compare V2](results/v3/diff/bench/eval_v2__v3_fresh.csv) and [V3](results/v3/diff/bench/eval_v3__v3_fresh.csv) for `v3fresh_au_rand_0_T293_L800`.
+| <img src="figures/gold.png" width="265" alt="Diffraction pattern of simulated gold on carbon"> | **Known lattice parameter** 3.9821 Å<br><br>**Trial estimates** Au 3.9883 Å and SrTiO₃ 3.9890 Å<br><br>The [classifier](temctf/diff3.py) uses the predicted reflection strengths and the measured spot distribution to identify **gold**. The refined estimate is **3.9827 Å**. |
 
 - **Separate peaks from the support.** Compare each peak with the median intensity at the same radius. Give paired spots more weight than isolated peaks.
 - **Compare crystal structures.** Predict reflection families using extinction rules, approximate structure factors, multiplicity and detector coverage. Normalize their weights so that a longer list of possible reflections does not automatically win. A background component explains accidental matches.
@@ -49,21 +49,23 @@ A longer list of possible reflections gave SrTiO₃ more chances to match backgr
 
 [See how a pair of (220) reflections gives a lattice estimate for diff-001](report/walkthrough/WALKTHROUGH.md).
 
-## What improved across three versions?
+## How accurate are the two methods?
 
-**These scores come from simulated benchmarks with known settings.** The 92 challenge cases comprise 60 TEM images and 32 diffraction patterns. Their hidden labels were unavailable. [See the full comparisons](report/v3_comparison_tables.md).
+| TEM images | Diffraction patterns |
+|---|---|
+| Fit the contrast transfer function to the averaged Fourier spectrum. | Find the beam center and pair opposite spots. |
+| Check the candidate specimen and refine compatible cases with the digital twin. | Compare peaks with the carbon background and test allowed reflections. |
+| Report defocus, astigmatism and axis angle. | Report material, lattice parameter and confidence. |
 
-| Simulated benchmark | V1 | V2 | V3 |
-|---|---:|---:|---:|
-| CTF score / 100 · 240 new images, 8 fields | 97.25 blind | 99.97 hybrid | **99.97 hybrid** |
-| Diffraction identification · 420 new patterns, 42 specimen groups | 57.6% | 60.0% | **77.1%** |
-| Diffraction score / 100 · same 420 patterns | 55.05 | 56.73 | **69.44** |
-| Diffraction identification · 1,500 earlier regression patterns | 85.7% | 87.7% | **96.2%** |
-| Gold mislabeled SrTiO₃ · earlier benchmark | — | 185 | **24** |
+| Simulated benchmark | Result |
+|---|---:|
+| Lens fitting score on 240 images from 8 specimen fields | **99.97 / 100** |
+| Mean absolute errors in defocus, astigmatism and axis | 0.0055 nm, 0.0090 nm, 0.078° |
+| Correct material identification on 420 patterns from 42 groups | **324 / 420 (77.1%)** |
+| Combined material and lattice score | 69.44 / 100 |
+| Mean absolute lattice error for correctly identified crystals | 0.020 Å |
 
-On the 420-pattern benchmark, the paired diffraction score gain over V2 was **12.7 points** (95% specimen-group bootstrap interval **7.0 to 18.5**). The score combines material identification and lattice error. The 1,500 earlier patterns informed development. Treat those results as regression checks. The [report](report/V3_TECHNICAL_REPORT.md) documents the discarded gold tie-break and subsequent reliability analysis.
-
-**Limits worth seeing.** Weak Au identification reached only 37%. Weak SrTiO₃ identification fell from 90% to 73%. Lateral registration helped rigid shifts, while drift during exposure and blur still caused large errors. The 112 degraded CTF images scored 65.02/100. These simulations do not establish performance on experimental TEM images.
+Drift and blur reduced lens accuracy. Weak diffraction spots made crystals harder to identify. Performance on experimental TEM data remains untested.
 
 ## What would I change at the microscope?
 
@@ -102,9 +104,6 @@ A clean checkout reproduced all **92 predictions byte for byte** and passed **69
 | Goal | Command from the root |
 |---|---|
 | Explore a case interactively | `python -m streamlit run dashboard/app.py` |
-| Rebuild comparison tables from saved benchmark rows | `python scripts/v3_50_compare.py` |
-| Compare versions on the challenge without claiming accuracy | `python scripts/v3_compare_challenge.py` |
-| Run without a simulator or Node | `python prepare.py --blind` then `python scripts/s10_challenge_predict.py --ctf v2_blind --out data/blind` |
 | Follow the physics in Python | [Eleven tutorial notebooks](notebooks/) and [setup notes](docs/REPRODUCE.md) |
 
 ## Explore the repository
@@ -113,12 +112,11 @@ A clean checkout reproduced all **92 predictions byte for byte** and passed **69
 
 | Directory | Contents |
 |---|---|
-| [temctf](temctf/) | Current V3 estimators, microscope bridge, simulation, scoring and uncertainty |
+| [temctf](temctf/) | Estimators, microscope bridge, simulation, scoring and uncertainty |
 | [scripts](scripts/) | Prediction entry point, validation, ablations and comparison scripts |
 | [report](report/) · [figures](figures/) · [results](results/) | Technical evidence, calibration settings, derived benchmark rows and comparisons |
-| [archive](archive/) | V1 and V2 research code and earlier predictions, separate from the active pipeline |
 | [tests](tests/) | Lens conventions, analytic derivatives, cache integrity, diffraction, dashboard state and output checks |
 
-[Reproduction and data provenance](docs/REPRODUCE.md) · [Version map](archive/README.md) · [Organizer scoring code](https://github.com/Advanced-EM/TEM-view-hackathon-2026/blob/8cc3755640e0c2b881a4c56113390a2a989ed2cc/challenges/03-analysis-ground-truth/score_analysis.py)
+[Reproduction and data provenance](docs/REPRODUCE.md) · [Organizer scoring code](https://github.com/Advanced-EM/TEM-view-hackathon-2026/blob/8cc3755640e0c2b881a4c56113390a2a989ed2cc/challenges/03-analysis-ground-truth/score_analysis.py)
 
 **Acknowledgments.** Challenge 1.9 was proposed by Roberto dos Reis, Northwestern University. Advanced-EM provides the simulator, challenge inputs and scoring code under their respective upstream terms. This project contributes the inverse fitting, classification, validation and interpretation workflows.
