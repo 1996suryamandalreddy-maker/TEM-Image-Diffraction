@@ -226,5 +226,7 @@ def au_sto_error():
 
 if __name__ == "__main__":
     res = dict(ctf=ctf_part(), diff=diff_part(), diagnostics=diagnostics(), au_sto=au_sto_error())
+    if not np.isfinite(res["ctf"]["blind"]["margin"]):
+        res["ctf"]["blind"]["margin"] = None  # no finite runner-up margin
     pv.write_json(OUT / "walkthrough_numbers.json", res)
     print(json.dumps({k: (v if k != "diff" else {kk: vv for kk, vv in v.items() if kk not in ("rows", "v3")}) for k, v in res.items()}, indent=1, default=str)[:6000])

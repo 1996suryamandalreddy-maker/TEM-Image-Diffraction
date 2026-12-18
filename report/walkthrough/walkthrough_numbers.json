@@ -7,7 +7,7 @@
    "sigma_df": 0.135,
    "sigma_A": 0.218,
    "sigma_ang": 0.519,
-   "margin": Infinity
+   "margin": null
   },
   "final": {
    "defocus_nm": -25.177,
