@@ -40,9 +40,13 @@ pure shot noise").
 | axis +45° | −25.18 | 11.90 | 166.7 | 6.769 |
 | no astigmatism | −25.18 | 0 | 0 | 4.543 |
 
-![candidate images and residuals](ctf000_3_candidates_residuals.png)
+![Predicted transfer power and full-image fit scores](../../figures/lens/settings.png)
 
-Top row: twin images (crops); bottom row: residual (data − model)/√model. Only the final fit leaves structureless noise.
+The first panel shows the fitted lens. The other panels each change one setting. Bright rings mark frequencies with high predicted transfer power. The scores come from the full image, with lower scores indicating a better match.
+
+![Sensitivity of the local fit to defocus and axis changes](../../figures/lens/minimum.png)
+
+The 3,721 trials above vary defocus and axis around the fitted values with astigmatism magnitude fixed. [Reproduce the study](../../scripts/lens_study.py).
 
 ### 4. Route taken (V3 hybrid, frozen choice `hybrid_v3`, registration on, blur model off)
 * Compatibility of the field with the image: z = 88 (threshold 8) → the field is the right one.

@@ -1,0 +1,32 @@
+TEM IMAGE AND DIFFRACTION ANALYSIS
+Challenge 1.9   /   2:00
+
+0:00–0:14    SLIDE 1    Opening
+[Start on the diffraction pattern. Pause after the question.]
+
+How can a microscope measure a lattice almost perfectly and still identify the wrong material? I’m Surya Mandalreddy. I tackled that question and recovered lens settings from noisy images.
+
+0:14–0:35    SLIDE 2    Testing the digital twin
+[Point to the bright center of the map, then to the wrong-field result.]
+
+First, I estimate the lens settings from the image alone. Then I check whether the simulated specimen matches. The software rejected all one hundred and twenty wrong fields. For this image, I tested over three thousand settings around the fit. The bright center shows the closest match.
+
+0:35–0:55    SLIDE 3    Recovering the lens settings
+[Point out the change in ring size and rotation. Read the scores from left to right.]
+
+These rings show the predicted response of the lens. Moving focus by five nanometers changes their spacing. Rotating the astigmatism axis turns the pattern. When I compare each simulated image with the measurement, the error rises from one to two point four, then six point eight.
+
+0:55–1:19    SLIDE 4    Identifying gold
+[Emphasize how close the two lattice estimates are.]
+
+Now look at this simulated gold specimen. Gold and strontium titanate fit lattice parameters less than a thousandth of an angstrom apart. My earlier code favored strontium titanate because more rings could match by chance. The new classifier accounts for expected reflection strengths, detector coverage and carbon scattering. It correctly identifies gold.
+
+1:19–1:40    SLIDE 5    Measuring the gain
+[Point to V2 and V3, then mention the failure cases.]
+
+Across four hundred and twenty simulated patterns, that change helped identify seventy-two more patterns correctly. Accuracy rose from sixty to seventy-seven percent. The combined material and lattice score gained nearly thirteen points. Weak gold remains difficult, so the software flags patterns where the evidence is poor.
+
+1:40–2:00    SLIDE 6    Choosing the next measurement
+[End on the camera-length result and hold for two seconds.]
+
+What would I change at the microscope? At equal dose, shortening the camera length to six hundred millimeters raised simulated identification accuracy from seventy-nine to ninety-four percent. My public repository includes all ninety-two predictions, the code and the tests.
