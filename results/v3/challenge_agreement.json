@@ -1,0 +1,26 @@
+{
+ "files": {
+  "V1": "archive/v1/predictions.csv",
+  "V2": "archive/v2/predictions.csv",
+  "V3": "predictions.csv"
+ },
+ "V2_vs_V3": {
+  "ctf_mean_agreement_score": 100.0,
+  "ctf_cases_lt90": 0,
+  "diff_same_specimen": "32/32",
+  "diff_max_abs_da_A": 0.0005
+ },
+ "V1_vs_V3": {
+  "ctf_mean_agreement_score": 100.0,
+  "ctf_cases_lt90": 0,
+  "diff_same_specimen": "32/32",
+  "diff_max_abs_da_A": 0.0007
+ },
+ "V1_vs_V2": {
+  "ctf_mean_agreement_score": 100.0,
+  "ctf_cases_lt90": 0,
+  "diff_same_specimen": "32/32",
+  "diff_max_abs_da_A": 0.0007
+ },
+ "changed_rows_v2_to_v3": []
+}

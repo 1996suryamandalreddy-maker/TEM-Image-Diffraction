@@ -1,0 +1,61 @@
+{
+ "source": "results/bench/v2_blind_raw__cal.csv (12 gold-on-carbon CAL fields, 240 images)",
+ "cv": {
+  "none": {
+   "kind": "none",
+   "bias": -1.1223,
+   "sd": 0.1398,
+   "rmse": 1.1309,
+   "p95": 1.3514
+  },
+  "constant": {
+   "kind": "constant",
+   "bias": -0.0001,
+   "sd": 0.1411,
+   "rmse": 0.1411,
+   "p95": 0.2585
+  },
+  "linear": {
+   "kind": "linear",
+   "bias": 0.0002,
+   "sd": 0.1309,
+   "rmse": 0.1309,
+   "p95": 0.2437
+  },
+  "physical": {
+   "kind": "physical",
+   "bias": 0.0003,
+   "sd": 0.131,
+   "rmse": 0.131,
+   "p95": 0.2497
+  },
+  "nonlinear": {
+   "kind": "nonlinear",
+   "bias": 0.0003,
+   "sd": 0.1321,
+   "rmse": 0.1321,
+   "p95": 0.2537
+  }
+ },
+ "chosen": "linear",
+ "model": {
+  "kind": "linear",
+  "feats": [
+   "raw_defocus_nm"
+  ],
+  "beta": [
+   -1.2362731088776855,
+   -0.0013979442400563968
+  ]
+ },
+ "df_bias_nm": 0.0,
+ "kappa": 1.2,
+ "sigma0_nm": 0.09,
+ "cal_cov68_df": 0.679,
+ "cal_cov95_df": 0.954,
+ "kappa_A": 1.1,
+ "sigma0_A_nm": 0.16,
+ "cal_cov68_A": 0.683,
+ "cal_cov95_A": 0.954,
+ "note": "Bias is physical (strong-phase / absorption non-linearity, results/bias_physics): it is specimen dependent (-0.4 nm graphene ... -1.5 nm 50 nm carbon); this calibration is valid for gold on ~15 nm carbon."
+}

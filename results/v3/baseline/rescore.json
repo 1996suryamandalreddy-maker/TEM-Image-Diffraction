@@ -1,0 +1,136 @@
+{
+ "note": "rescoring of stored V2 rows with the official case_score; no data regenerated",
+ "ctf": {
+  "hybrid__astig": {
+   "n": 110,
+   "rescored": 99.964,
+   "stored": 99.964,
+   "max_abs_diff": 0.0005,
+   "n_fields": 12,
+   "n_errors": 0,
+   "routing": {
+    "twin": 110
+   }
+  },
+  "hybrid__defocus": {
+   "n": 110,
+   "rescored": 99.984,
+   "stored": 99.984,
+   "max_abs_diff": 0.0005,
+   "n_fields": 12,
+   "n_errors": 0,
+   "routing": {
+    "twin": 110
+   }
+  },
+  "hybrid__dose": {
+   "n": 180,
+   "rescored": 99.956,
+   "stored": 99.956,
+   "max_abs_diff": 0.0005,
+   "n_fields": 12,
+   "n_errors": 0,
+   "routing": {
+    "twin": 180
+   }
+  },
+  "hybrid__imperf": {
+   "n": 180,
+   "rescored": 78.712,
+   "stored": 78.712,
+   "max_abs_diff": 0.0006,
+   "n_fields": 12,
+   "n_errors": 0,
+   "routing": {
+    "twin": 10,
+    "blind": 170
+   }
+  },
+  "hybrid__specimen": {
+   "n": 300,
+   "rescored": 96.435,
+   "stored": 96.435,
+   "max_abs_diff": 0.0005,
+   "n_fields": 43,
+   "n_errors": 0,
+   "routing": {
+    "twin": 293,
+    "blind": 7
+   }
+  },
+  "hybrid__test": {
+   "n": 240,
+   "rescored": 99.986,
+   "stored": 99.986,
+   "max_abs_diff": 0.0005,
+   "n_fields": 12,
+   "n_errors": 0,
+   "routing": {
+    "twin": 240
+   }
+  },
+  "v2_blind__test": {
+   "n": 240,
+   "rescored": 99.101,
+   "stored": 99.101,
+   "max_abs_diff": 0.0005,
+   "n_fields": 12,
+   "n_errors": 0
+  }
+ },
+ "claims": {
+  "v2_blind_test_mean (doc 99.10, review 99.101)": 99.101,
+  "hybrid_test_mean (doc 99.99, review 99.986)": 99.986,
+  "ctf_test_fields (README said 20 per split; actual)": [
+   "nb_test_-20_0",
+   "nb_test_-20_20",
+   "nb_test_0_-20",
+   "nb_test_20_-20",
+   "xyzg_test_0",
+   "xyzg_test_1",
+   "xyzg_test_2",
+   "xyzg_test_3",
+   "xyzg_test_4",
+   "xyzg_test_5",
+   "xyzg_test_6",
+   "xyzg_test_7"
+  ],
+  "ctf_test_n_fields": 12,
+  "imperf_hybrid_routing (README said all fell back)": {
+   "twin": 10,
+   "blind": 170
+  }
+ },
+ "diffraction_test": {
+  "n": 1500,
+  "correct": 1315,
+  "score": 85.896,
+  "confusion": {
+   "au": {
+    "au": 395,
+    "sto": 185
+   },
+   "si": {
+    "si": 460
+   },
+   "sto": {
+    "sto": 460
+   }
+  },
+  "n_strong": 1280,
+  "weak_by_specimen": {
+   "au": 220
+  },
+  "strong_score": 95.627,
+  "conf_ge_090": {
+   "n": 1100,
+   "correct": 1100
+  },
+  "fields": 75,
+  "cov95_correct_valid": {
+   "denominator": 1312,
+   "missing_sigma": 3,
+   "coverage": 0.861
+  }
+ }
+}

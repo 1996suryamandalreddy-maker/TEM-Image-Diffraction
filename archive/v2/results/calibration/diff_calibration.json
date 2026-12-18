@@ -1,0 +1,18 @@
+{
+ "source": "v2_blind__diff_cal.csv, strong-signal fields, correctly identified",
+ "bias_A": {
+  "au": 0.00271,
+  "si": 0.00156,
+  "sto": 0.00047
+ },
+ "kappa": {
+  "au": 1.532,
+  "si": 1.237,
+  "sto": 1.938
+ },
+ "n": {
+  "au": 127,
+  "si": 210,
+  "sto": 210
+ }
+}

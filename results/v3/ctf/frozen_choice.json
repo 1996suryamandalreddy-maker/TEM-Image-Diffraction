@@ -1,0 +1,582 @@
+{
+ "method": "hybrid_v3",
+ "tag": "hv3_reg",
+ "opts": {
+  "register": true,
+  "blur": false
+ },
+ "rule": "max imperf_val score subject to clean val >= V2 hybrid - 0.05; must beat V2 hybrid on imperf_val",
+ "selection": {
+  "imperf_val": {
+   "v2_blind": {
+    "score": 60.795,
+    "by_group": {
+     "blur 1.0": {
+      "n": 4,
+      "score": 68.233,
+      "p10": 24.76,
+      "min": 0.0,
+      "fail_lt50": 1
+     },
+     "blur 1.5": {
+      "n": 4,
+      "score": 21.454,
+      "p10": 0.78,
+      "min": 0.01,
+      "fail_lt50": 3
+     },
+     "blur 2.5": {
+      "n": 4,
+      "score": 0.0,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "contamination 0.5": {
+      "n": 4,
+      "score": 97.937,
+      "p10": 95.78,
+      "min": 94.43,
+      "fail_lt50": 0
+     },
+     "drift 1": {
+      "n": 4,
+      "score": 98.053,
+      "p10": 97.11,
+      "min": 96.8,
+      "fail_lt50": 0
+     },
+     "drift 3": {
+      "n": 4,
+      "score": 0.001,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "drift 6": {
+      "n": 4,
+      "score": 0.0,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "noise 0": {
+      "n": 4,
+      "score": 0.0,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "readout 5": {
+      "n": 4,
+      "score": 98.708,
+      "p10": 97.02,
+      "min": 96.19,
+      "fail_lt50": 0
+     },
+     "rotate 2": {
+      "n": 4,
+      "score": 95.382,
+      "p10": 94.28,
+      "min": 93.83,
+      "fail_lt50": 0
+     },
+     "scale 0.02": {
+      "n": 4,
+      "score": 73.883,
+      "p10": 63.91,
+      "min": 62.7,
+      "fail_lt50": 0
+     },
+     "shift 15": {
+      "n": 4,
+      "score": 99.184,
+      "p10": 98.02,
+      "min": 97.31,
+      "fail_lt50": 0
+     },
+     "shift 3": {
+      "n": 4,
+      "score": 98.938,
+      "p10": 97.23,
+      "min": 96.17,
+      "fail_lt50": 0
+     },
+     "shift 40": {
+      "n": 4,
+      "score": 99.356,
+      "p10": 98.59,
+      "min": 98.18,
+      "fail_lt50": 0
+     }
+    },
+    "routes": {
+     "blind": 56
+    },
+    "sec": 29.8
+   },
+   "hybrid": {
+    "score": 60.795,
+    "by_group": {
+     "blur 1.0": {
+      "n": 4,
+      "score": 68.233,
+      "p10": 24.76,
+      "min": 0.0,
+      "fail_lt50": 1
+     },
+     "blur 1.5": {
+      "n": 4,
+      "score": 21.454,
+      "p10": 0.78,
+      "min": 0.01,
+      "fail_lt50": 3
+     },
+     "blur 2.5": {
+      "n": 4,
+      "score": 0.0,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "contamination 0.5": {
+      "n": 4,
+      "score": 97.937,
+      "p10": 95.78,
+      "min": 94.43,
+      "fail_lt50": 0
+     },
+     "drift 1": {
+      "n": 4,
+      "score": 98.053,
+      "p10": 97.11,
+      "min": 96.8,
+      "fail_lt50": 0
+     },
+     "drift 3": {
+      "n": 4,
+      "score": 0.001,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "drift 6": {
+      "n": 4,
+      "score": 0.0,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "noise 0": {
+      "n": 4,
+      "score": 0.0,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "readout 5": {
+      "n": 4,
+      "score": 98.708,
+      "p10": 97.02,
+      "min": 96.19,
+      "fail_lt50": 0
+     },
+     "rotate 2": {
+      "n": 4,
+      "score": 95.382,
+      "p10": 94.28,
+      "min": 93.83,
+      "fail_lt50": 0
+     },
+     "scale 0.02": {
+      "n": 4,
+      "score": 73.883,
+      "p10": 63.91,
+      "min": 62.7,
+      "fail_lt50": 0
+     },
+     "shift 15": {
+      "n": 4,
+      "score": 99.184,
+      "p10": 98.02,
+      "min": 97.31,
+      "fail_lt50": 0
+     },
+     "shift 3": {
+      "n": 4,
+      "score": 98.938,
+      "p10": 97.23,
+      "min": 96.17,
+      "fail_lt50": 0
+     },
+     "shift 40": {
+      "n": 4,
+      "score": 99.356,
+      "p10": 98.59,
+      "min": 98.18,
+      "fail_lt50": 0
+     }
+    },
+    "routes": {
+     "blind": 56
+    },
+    "sec": 245.2
+   },
+   "hv3_reg": {
+    "score": 60.937,
+    "by_group": {
+     "blur 1.0": {
+      "n": 4,
+      "score": 68.233,
+      "p10": 24.76,
+      "min": 0.0,
+      "fail_lt50": 1
+     },
+     "blur 1.5": {
+      "n": 4,
+      "score": 21.454,
+      "p10": 0.78,
+      "min": 0.01,
+      "fail_lt50": 3
+     },
+     "blur 2.5": {
+      "n": 4,
+      "score": 0.0,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "contamination 0.5": {
+      "n": 4,
+      "score": 97.937,
+      "p10": 95.78,
+      "min": 94.43,
+      "fail_lt50": 0
+     },
+     "drift 1": {
+      "n": 4,
+      "score": 98.053,
+      "p10": 97.11,
+      "min": 96.8,
+      "fail_lt50": 0
+     },
+     "drift 3": {
+      "n": 4,
+      "score": 0.001,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "drift 6": {
+      "n": 4,
+      "score": 0.0,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "noise 0": {
+      "n": 4,
+      "score": 0.0,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "readout 5": {
+      "n": 4,
+      "score": 98.708,
+      "p10": 97.02,
+      "min": 96.19,
+      "fail_lt50": 0
+     },
+     "rotate 2": {
+      "n": 4,
+      "score": 95.382,
+      "p10": 94.28,
+      "min": 93.83,
+      "fail_lt50": 0
+     },
+     "scale 0.02": {
+      "n": 4,
+      "score": 73.883,
+      "p10": 63.91,
+      "min": 62.7,
+      "fail_lt50": 0
+     },
+     "shift 15": {
+      "n": 4,
+      "score": 99.999,
+      "p10": 100.0,
+      "min": 100.0,
+      "fail_lt50": 0
+     },
+     "shift 3": {
+      "n": 4,
+      "score": 99.999,
+      "p10": 100.0,
+      "min": 100.0,
+      "fail_lt50": 0
+     },
+     "shift 40": {
+      "n": 4,
+      "score": 99.473,
+      "p10": 98.67,
+      "min": 98.18,
+      "fail_lt50": 0
+     }
+    },
+    "routes": {
+     "blind": 47,
+     "twin": 9
+    },
+    "sec": 107.89
+   },
+   "hv3_blur": {
+    "score": 60.795,
+    "by_group": {
+     "blur 1.0": {
+      "n": 4,
+      "score": 68.233,
+      "p10": 24.76,
+      "min": 0.0,
+      "fail_lt50": 1
+     },
+     "blur 1.5": {
+      "n": 4,
+      "score": 21.454,
+      "p10": 0.78,
+      "min": 0.01,
+      "fail_lt50": 3
+     },
+     "blur 2.5": {
+      "n": 4,
+      "score": 0.0,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "contamination 0.5": {
+      "n": 4,
+      "score": 97.937,
+      "p10": 95.78,
+      "min": 94.43,
+      "fail_lt50": 0
+     },
+     "drift 1": {
+      "n": 4,
+      "score": 98.053,
+      "p10": 97.11,
+      "min": 96.8,
+      "fail_lt50": 0
+     },
+     "drift 3": {
+      "n": 4,
+      "score": 0.001,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "drift 6": {
+      "n": 4,
+      "score": 0.0,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "noise 0": {
+      "n": 4,
+      "score": 0.0,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "readout 5": {
+      "n": 4,
+      "score": 98.708,
+      "p10": 97.02,
+      "min": 96.19,
+      "fail_lt50": 0
+     },
+     "rotate 2": {
+      "n": 4,
+      "score": 95.382,
+      "p10": 94.28,
+      "min": 93.83,
+      "fail_lt50": 0
+     },
+     "scale 0.02": {
+      "n": 4,
+      "score": 73.883,
+      "p10": 63.91,
+      "min": 62.7,
+      "fail_lt50": 0
+     },
+     "shift 15": {
+      "n": 4,
+      "score": 99.184,
+      "p10": 98.02,
+      "min": 97.31,
+      "fail_lt50": 0
+     },
+     "shift 3": {
+      "n": 4,
+      "score": 98.938,
+      "p10": 97.23,
+      "min": 96.17,
+      "fail_lt50": 0
+     },
+     "shift 40": {
+      "n": 4,
+      "score": 99.356,
+      "p10": 98.59,
+      "min": 98.18,
+      "fail_lt50": 0
+     }
+    },
+    "routes": {
+     "blind": 54,
+     "twin": 2
+    },
+    "sec": 248.43
+   },
+   "hv3_both": {
+    "score": 60.937,
+    "by_group": {
+     "blur 1.0": {
+      "n": 4,
+      "score": 68.233,
+      "p10": 24.76,
+      "min": 0.0,
+      "fail_lt50": 1
+     },
+     "blur 1.5": {
+      "n": 4,
+      "score": 21.454,
+      "p10": 0.78,
+      "min": 0.01,
+      "fail_lt50": 3
+     },
+     "blur 2.5": {
+      "n": 4,
+      "score": 0.0,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "contamination 0.5": {
+      "n": 4,
+      "score": 97.937,
+      "p10": 95.78,
+      "min": 94.43,
+      "fail_lt50": 0
+     },
+     "drift 1": {
+      "n": 4,
+      "score": 98.053,
+      "p10": 97.11,
+      "min": 96.8,
+      "fail_lt50": 0
+     },
+     "drift 3": {
+      "n": 4,
+      "score": 0.001,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "drift 6": {
+      "n": 4,
+      "score": 0.0,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "noise 0": {
+      "n": 4,
+      "score": 0.0,
+      "p10": 0.0,
+      "min": 0.0,
+      "fail_lt50": 4
+     },
+     "readout 5": {
+      "n": 4,
+      "score": 98.708,
+      "p10": 97.02,
+      "min": 96.19,
+      "fail_lt50": 0
+     },
+     "rotate 2": {
+      "n": 4,
+      "score": 95.382,
+      "p10": 94.28,
+      "min": 93.83,
+      "fail_lt50": 0
+     },
+     "scale 0.02": {
+      "n": 4,
+      "score": 73.883,
+      "p10": 63.91,
+      "min": 62.7,
+      "fail_lt50": 0
+     },
+     "shift 15": {
+      "n": 4,
+      "score": 99.999,
+      "p10": 100.0,
+      "min": 100.0,
+      "fail_lt50": 0
+     },
+     "shift 3": {
+      "n": 4,
+      "score": 99.999,
+      "p10": 100.0,
+      "min": 100.0,
+      "fail_lt50": 0
+     },
+     "shift 40": {
+      "n": 4,
+      "score": 99.473,
+      "p10": 98.67,
+      "min": 98.18,
+      "fail_lt50": 0
+     }
+    },
+    "routes": {
+     "blind": 45,
+     "twin": 11
+    },
+    "sec": 116.45
+   }
+  },
+  "val": {
+   "hybrid": {
+    "score": 99.988,
+    "routes": {
+     "twin": 60
+    },
+    "min": 99.67
+   },
+   "hv3_reg": {
+    "score": 99.988,
+    "routes": {
+     "twin": 60
+    },
+    "min": 99.67
+   },
+   "hv3_blur": {
+    "score": 99.988,
+    "routes": {
+     "twin": 60
+    },
+    "min": 99.67
+   },
+   "hv3_both": {
+    "score": 99.988,
+    "routes": {
+     "twin": 60
+    },
+    "min": 99.67
+   }
+  }
+ },
+ "note": "frozen before any fresh-field scoring"
+}

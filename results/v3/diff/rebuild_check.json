@@ -1,0 +1,8 @@
+{
+ "what": "data/v3/diff rebuilt from scratch in an isolated folder (TEMCTF_V3DIFF_ROOT) with the current code",
+ "bins_identical": "196/196",
+ "xyz_identical": "98/98",
+ "rows_csv_identical": true,
+ "build_report_identical": true,
+ "manifest": "only the cache keys differed (engine hash changed from the dump.mjs file hash to DUMP_PHYSICS_VERSION); the rebuilt manifest replaced the old one, old kept as manifest.prev_enginekey.json"
+}

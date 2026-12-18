@@ -1,0 +1,379 @@
+{
+ "default": {
+  "opts": {},
+  "score_offset_removed": 98.228,
+  "score_ci": [
+   97.669,
+   98.724
+  ],
+  "df_offset": -1.084,
+  "df_sd": 0.192,
+  "A_rmse": 0.258,
+  "ang_mae_A_ge_3": 0.372,
+  "fail_rate": 0.0,
+  "sec_mean": 7.72
+ },
+ "tile128": {
+  "opts": {
+   "tile": 128
+  },
+  "score_offset_removed": 98.151,
+  "score_ci": [
+   97.546,
+   98.653
+  ],
+  "df_offset": -1.114,
+  "df_sd": 0.201,
+  "A_rmse": 0.27,
+  "ang_mae_A_ge_3": 0.372,
+  "fail_rate": 0.0,
+  "sec_mean": 5.391
+ },
+ "tile192": {
+  "opts": {
+   "tile": 192,
+   "stride": 16
+  },
+  "score_offset_removed": 98.087,
+  "score_ci": [
+   97.466,
+   98.615
+  ],
+  "df_offset": -1.069,
+  "df_sd": 0.198,
+  "A_rmse": 0.278,
+  "ang_mae_A_ge_3": 0.325,
+  "fail_rate": 0.0,
+  "sec_mean": 12.45
+ },
+ "tile224_single": {
+  "opts": {
+   "tile": 224,
+   "stride": 224
+  },
+  "score_offset_removed": 97.999,
+  "score_ci": [
+   97.017,
+   98.728
+  ],
+  "df_offset": -1.041,
+  "df_sd": 0.261,
+  "A_rmse": 0.285,
+  "ang_mae_A_ge_3": 0.312,
+  "fail_rate": 0.0,
+  "sec_mean": 16.82
+ },
+ "stride32": {
+  "opts": {
+   "stride": 32
+  },
+  "score_offset_removed": 98.349,
+  "score_ci": [
+   97.807,
+   98.802
+  ],
+  "df_offset": -1.088,
+  "df_sd": 0.183,
+  "A_rmse": 0.252,
+  "ang_mae_A_ge_3": 0.346,
+  "fail_rate": 0.0,
+  "sec_mean": 8.31
+ },
+ "tukey": {
+  "opts": {
+   "window": "tukey"
+  },
+  "score_offset_removed": 98.573,
+  "score_ci": [
+   98.104,
+   98.957
+  ],
+  "df_offset": -1.097,
+  "df_sd": 0.169,
+  "A_rmse": 0.248,
+  "ang_mae_A_ge_3": 0.311,
+  "fail_rate": 0.0,
+  "sec_mean": 6.303
+ },
+ "mask_none": {
+  "opts": {
+   "mask": "none"
+  },
+  "score_offset_removed": 17.368,
+  "score_ci": [
+   15.807,
+   18.841
+  ],
+  "df_offset": -7.32,
+  "df_sd": 23.803,
+  "A_rmse": 2.059,
+  "ang_mae_A_ge_3": 6.191,
+  "fail_rate": 0.1333,
+  "sec_mean": 7.266
+ },
+ "mask_robust": {
+  "opts": {
+   "mask": "robust",
+   "mask_thresh": 5.0
+  },
+  "score_offset_removed": 97.962,
+  "score_ci": [
+   97.405,
+   98.468
+  ],
+  "df_offset": -1.076,
+  "df_sd": 0.201,
+  "A_rmse": 0.302,
+  "ang_mae_A_ge_3": 0.381,
+  "fail_rate": 0.0,
+  "sec_mean": 8.396
+ },
+ "kmax045": {
+  "opts": {
+   "kmax": 0.45
+  },
+  "score_offset_removed": 95.575,
+  "score_ci": [
+   94.114,
+   96.845
+  ],
+  "df_offset": -1.028,
+  "df_sd": 0.518,
+  "A_rmse": 0.477,
+  "ang_mae_A_ge_3": 0.509,
+  "fail_rate": 0.0,
+  "sec_mean": 5.395
+ },
+ "kmax062": {
+  "opts": {
+   "kmax": 0.62
+  },
+  "score_offset_removed": 98.403,
+  "score_ci": [
+   97.862,
+   98.856
+  ],
+  "df_offset": -1.084,
+  "df_sd": 0.178,
+  "A_rmse": 0.236,
+  "ang_mae_A_ge_3": 0.365,
+  "fail_rate": 0.0,
+  "sec_mean": 11.175
+ },
+ "kmin010": {
+  "opts": {
+   "kmin": 0.1
+  },
+  "score_offset_removed": 98.458,
+  "score_ci": [
+   98.048,
+   98.821
+  ],
+  "df_offset": -1.079,
+  "df_sd": 0.185,
+  "A_rmse": 0.256,
+  "ang_mae_A_ge_3": 0.363,
+  "fail_rate": 0.0,
+  "sec_mean": 8.294
+ },
+ "uniform_weight": {
+  "opts": {
+   "weight": "uniform"
+  },
+  "score_offset_removed": 93.159,
+  "score_ci": [
+   90.839,
+   95.259
+  ],
+  "df_offset": -1.298,
+  "df_sd": 0.635,
+  "A_rmse": 0.51,
+  "ang_mae_A_ge_3": 0.683,
+  "fail_rate": 0.0,
+  "sec_mean": 8.304
+ },
+ "knots0.03": {
+  "opts": {
+   "knot_step": 0.03
+  },
+  "score_offset_removed": 98.181,
+  "score_ci": [
+   97.655,
+   98.66
+  ],
+  "df_offset": -1.074,
+  "df_sd": 0.208,
+  "A_rmse": 0.278,
+  "ang_mae_A_ge_3": 0.369,
+  "fail_rate": 0.0,
+  "sec_mean": 10.689
+ },
+ "knots0.08": {
+  "opts": {
+   "knot_step": 0.08
+  },
+  "score_offset_removed": 98.438,
+  "score_ci": [
+   97.991,
+   98.836
+  ],
+  "df_offset": -1.08,
+  "df_sd": 0.188,
+  "A_rmse": 0.245,
+  "ang_mae_A_ge_3": 0.376,
+  "fail_rate": 0.0,
+  "sec_mean": 6.896
+ },
+ "nelder_mead": {
+  "opts": {
+   "optimizer": "nelder-mead"
+  },
+  "score_offset_removed": 98.228,
+  "score_ci": [
+   97.669,
+   98.724
+  ],
+  "df_offset": -1.084,
+  "df_sd": 0.192,
+  "A_rmse": 0.258,
+  "ang_mae_A_ge_3": 0.372,
+  "fail_rate": 0.0,
+  "sec_mean": 13.518
+ },
+ "polar_param": {
+  "opts": {
+   "param": "polar"
+  },
+  "score_offset_removed": 98.228,
+  "score_ci": [
+   97.669,
+   98.724
+  ],
+  "df_offset": -1.084,
+  "df_sd": 0.192,
+  "A_rmse": 0.258,
+  "ang_mae_A_ge_3": 0.372,
+  "fail_rate": 0.0,
+  "sec_mean": 8.306
+ },
+ "ampphase0.07": {
+  "opts": {
+   "amp_phase": 0.07
+  },
+  "score_offset_removed": 98.129,
+  "score_ci": [
+   97.553,
+   98.633
+  ],
+  "df_offset": -1.653,
+  "df_sd": 0.215,
+  "A_rmse": 0.264,
+  "ang_mae_A_ge_3": 0.375,
+  "fail_rate": 0.0,
+  "sec_mean": 8.497
+ },
+ "ampphase0.15": {
+  "opts": {
+   "amp_phase": 0.15
+  },
+  "score_offset_removed": 97.877,
+  "score_ci": [
+   97.286,
+   98.411
+  ],
+  "df_offset": -2.311,
+  "df_sd": 0.278,
+  "A_rmse": 0.28,
+  "ang_mae_A_ge_3": 0.383,
+  "fail_rate": 0.0,
+  "sec_mean": 8.576
+ },
+ "ampphase-0.07": {
+  "opts": {
+   "amp_phase": -0.07
+  },
+  "score_offset_removed": 98.237,
+  "score_ci": [
+   97.679,
+   98.732
+  ],
+  "df_offset": -0.518,
+  "df_sd": 0.197,
+  "A_rmse": 0.259,
+  "ang_mae_A_ge_3": 0.371,
+  "fail_rate": 0.0,
+  "sec_mean": 5.334
+ },
+ "ampphase-0.15": {
+  "opts": {
+   "amp_phase": -0.15
+  },
+  "score_offset_removed": 98.166,
+  "score_ci": [
+   97.606,
+   98.666
+  ],
+  "df_offset": 0.127,
+  "df_sd": 0.225,
+  "A_rmse": 0.264,
+  "ang_mae_A_ge_3": 0.37,
+  "fail_rate": 0.0,
+  "sec_mean": 6.216
+ },
+ "combo1": {
+  "opts": {
+   "window": "tukey",
+   "kmin": 0.1,
+   "knot_step": 0.08,
+   "stride": 32
+  },
+  "score_offset_removed": 98.623,
+  "score_ci": [
+   98.171,
+   98.964
+  ],
+  "df_offset": -1.09,
+  "df_sd": 0.154,
+  "A_rmse": 0.255,
+  "ang_mae_A_ge_3": 0.299,
+  "fail_rate": 0.0,
+  "sec_mean": 5.146
+ },
+ "combo2": {
+  "opts": {
+   "window": "tukey",
+   "kmin": 0.1,
+   "knot_step": 0.08,
+   "stride": 32,
+   "kmax": 0.62
+  },
+  "score_offset_removed": 98.778,
+  "score_ci": [
+   98.341,
+   99.097
+  ],
+  "df_offset": -1.086,
+  "df_sd": 0.146,
+  "A_rmse": 0.232,
+  "ang_mae_A_ge_3": 0.289,
+  "fail_rate": 0.0,
+  "sec_mean": 8.963
+ },
+ "combo3": {
+  "opts": {
+   "window": "tukey",
+   "knot_step": 0.08
+  },
+  "score_offset_removed": 98.643,
+  "score_ci": [
+   98.206,
+   98.999
+  ],
+  "df_offset": -1.092,
+  "df_sd": 0.159,
+  "A_rmse": 0.253,
+  "ang_mae_A_ge_3": 0.311,
+  "fail_rate": 0.0,
+  "sec_mean": 7.585
+ }
+}

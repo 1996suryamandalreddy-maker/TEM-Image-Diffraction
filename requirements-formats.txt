@@ -1,0 +1,4 @@
+# Optional: experimental file formats (imported only when such a file is opened)
+h5py==3.16.0
+mrcfile==1.5.4
+rosettasciio==0.15.0

@@ -1,0 +1,46 @@
+{
+ "cpu": {
+  "logical": 16,
+  "physical": 16
+ },
+ "gpu": {
+  "torch": "2.5.1+cpu",
+  "cuda": false,
+  "device": null
+ },
+ "n_images": 24,
+ "runs": {
+  "v2_blind": {
+   "n": 24,
+   "sec_mean": 1.53,
+   "sec_median": 1.51,
+   "sec_max": 1.75,
+   "score": 99.47,
+   "rss_MiB_max": 297.0
+  },
+  "v2_blind_ml_guided": {
+   "n": 24,
+   "sec_mean": 1.05,
+   "sec_median": 1.04,
+   "sec_max": 1.21,
+   "score": 99.47,
+   "rss_MiB_max": 313.0
+  },
+  "hybrid": {
+   "n": 24,
+   "sec_mean": 1.89,
+   "sec_median": 1.88,
+   "sec_max": 2.16,
+   "score": 99.99,
+   "rss_MiB_max": 353.0
+  },
+  "v2_twin": {
+   "n": 6,
+   "sec_mean": 10.97,
+   "sec_median": 10.98,
+   "sec_max": 11.06,
+   "score": 99.97,
+   "rss_MiB_max": 353.0
+  }
+ }
+}

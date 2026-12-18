@@ -1,0 +1,106 @@
+{
+ "method": "v3",
+ "opts": {
+  "c0": 4.0
+ },
+ "variant": "c0_4",
+ "objective": 78.068,
+ "pool": "adaptive",
+ "selection_sets": [
+  "v3 val",
+  "v2archive cal"
+ ],
+ "ranking": [
+  {
+   "name": "c0_6_noprof",
+   "opts": {
+    "c0": 6.0,
+    "profile_fallback": false
+   },
+   "v3_val_score": 70.48,
+   "v2archive_cal_score": 86.799,
+   "v3_val_acc": 0.7964,
+   "v2archive_cal_acc": 0.9275,
+   "objective": 78.639,
+   "sec": 0.292
+  },
+  {
+   "name": "c0_4",
+   "opts": {
+    "c0": 4.0
+   },
+   "v3_val_score": 69.709,
+   "v2archive_cal_score": 86.427,
+   "v3_val_acc": 0.7893,
+   "v2archive_cal_acc": 0.9304,
+   "objective": 78.068,
+   "sec": 0.327
+  },
+  {
+   "name": "c0_6",
+   "opts": {
+    "c0": 6.0
+   },
+   "v3_val_score": 69.611,
+   "v2archive_cal_score": 86.511,
+   "v3_val_acc": 0.7821,
+   "v2archive_cal_acc": 0.9275,
+   "objective": 78.061,
+   "sec": 0.292
+  },
+  {
+   "name": "c0_8",
+   "opts": {
+    "c0": 8.0
+   },
+   "v3_val_score": 69.13,
+   "v2archive_cal_score": 86.226,
+   "v3_val_acc": 0.7786,
+   "v2archive_cal_acc": 0.9268,
+   "objective": 77.678,
+   "sec": 0.285
+  },
+  {
+   "name": "c0_10",
+   "opts": {
+    "c0": 10.0
+   },
+   "v3_val_score": 68.966,
+   "v2archive_cal_score": 86.123,
+   "v3_val_acc": 0.7786,
+   "v2archive_cal_acc": 0.9268,
+   "objective": 77.545,
+   "sec": 0.287
+  },
+  {
+   "name": "c0_6_fb2",
+   "opts": {
+    "c0": 6.0,
+    "c0_fallback": 2.0
+   },
+   "v3_val_score": 67.848,
+   "v2archive_cal_score": 86.306,
+   "v3_val_acc": 0.7536,
+   "v2archive_cal_acc": 0.921,
+   "objective": 77.077,
+   "sec": 0.292
+  },
+  {
+   "name": "c0_8_nolow",
+   "opts": {
+    "c0": 8.0,
+    "c0_fallback": 0.0
+   },
+   "v3_val_score": 67.487,
+   "v2archive_cal_score": 84.43,
+   "v3_val_acc": 0.7679,
+   "v2archive_cal_acc": 0.8986,
+   "objective": 75.958,
+   "sec": 0.303
+  }
+ ],
+ "note": "frozen before any fresh-split scoring; do not tune further on the fresh split",
+ "pool_w_room_min": 0.7,
+ "pool_evidence": "results/v3/diff/pool_validation_selection.json",
+ "pool_reason": "selection batches (honest method): adaptive +6.0 on room-temperature batches and never worse on average in any scenario; always-pool averaged +1.3 but lost -0.46 on strained batches (worse in 58 %). Criterion fixed beforehand: never worse on average."
+}

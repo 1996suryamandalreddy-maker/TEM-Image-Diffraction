@@ -1,0 +1,74 @@
+{
+ "room": {
+  "n_rows": 400,
+  "batches": 100,
+  "raw": 82.47,
+  "clip": 82.47,
+  "eb": 83.49,
+  "eb_minus_raw_mean": 1.02,
+  "eb_minus_raw_p2_5": 0.22,
+  "eb_minus_raw_p97_5": 2.28,
+  "frac_batches_eb_worse": 0.0,
+  "free_weight_mean": 0.117,
+  "whole_set": {
+   "raw": 83.36,
+   "clip": 83.36,
+   "eb": 84.37,
+   "free_weight": 0.111
+  }
+ },
+ "heated": {
+  "n_rows": 800,
+  "batches": 100,
+  "raw": 84.81,
+  "clip": 84.82,
+  "eb": 84.86,
+  "eb_minus_raw_mean": 0.05,
+  "eb_minus_raw_p2_5": -0.04,
+  "eb_minus_raw_p97_5": 0.41,
+  "frac_batches_eb_worse": 0.29,
+  "free_weight_mean": 0.075,
+  "whole_set": {
+   "raw": 83.7,
+   "clip": 83.71,
+   "eb": 83.76,
+   "free_weight": 0.054
+  }
+ },
+ "thermal_mixed": {
+  "n_rows": 1200,
+  "batches": 100,
+  "raw": 83.47,
+  "clip": 83.48,
+  "eb": 83.59,
+  "eb_minus_raw_mean": 0.12,
+  "eb_minus_raw_p2_5": -0.33,
+  "eb_minus_raw_p97_5": 0.82,
+  "frac_batches_eb_worse": 0.33,
+  "free_weight_mean": 0.093,
+  "whole_set": {
+   "raw": 83.58,
+   "clip": 83.59,
+   "eb": 83.72,
+   "free_weight": 0.067
+  }
+ },
+ "mixed_with_xyz": {
+  "n_rows": 1500,
+  "batches": 100,
+  "raw": 85.14,
+  "clip": 79.07,
+  "eb": 85.15,
+  "eb_minus_raw_mean": 0.01,
+  "eb_minus_raw_p2_5": -0.77,
+  "eb_minus_raw_p97_5": 0.57,
+  "frac_batches_eb_worse": 0.38,
+  "free_weight_mean": 0.282,
+  "whole_set": {
+   "raw": 85.9,
+   "clip": 80.02,
+   "eb": 85.91,
+   "free_weight": 0.266
+  }
+ }
+}

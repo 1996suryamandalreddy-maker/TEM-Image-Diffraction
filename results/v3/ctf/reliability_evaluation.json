@@ -1,0 +1,305 @@
+{
+ "note": "rule chosen on development data after the fresh-set problem was seen; fresh numbers are therefore not fully blind for this flag",
+ "results": {
+  "ctf_fresh / V3 hybrid": {
+   "old": {
+    "n": 240,
+    "reliable": 240,
+    "mean_score_reliable": 99.97,
+    "mean_score_unreliable": null,
+    "reliable_lt50": 0,
+    "reliable_lt90": 0,
+    "failures_lt50": 0,
+    "failures_flagged": 0,
+    "good_flagged": 0,
+    "n_good": 240
+   },
+   "new": {
+    "n": 240,
+    "reliable": 240,
+    "mean_score_reliable": 99.97,
+    "mean_score_unreliable": null,
+    "reliable_lt50": 0,
+    "reliable_lt90": 0,
+    "failures_lt50": 0,
+    "failures_flagged": 0,
+    "good_flagged": 0,
+    "n_good": 240
+   }
+  },
+  "ctf_fresh / blind only (experimental-data route)": {
+   "old": {
+    "n": 240,
+    "reliable": 239,
+    "mean_score_reliable": 99.03,
+    "mean_score_unreliable": 99.89,
+    "reliable_lt50": 0,
+    "reliable_lt90": 3,
+    "failures_lt50": 0,
+    "failures_flagged": 0,
+    "good_flagged": 1,
+    "n_good": 237
+   },
+   "new": {
+    "n": 240,
+    "reliable": 239,
+    "mean_score_reliable": 99.03,
+    "mean_score_unreliable": 99.89,
+    "reliable_lt50": 0,
+    "reliable_lt90": 3,
+    "failures_lt50": 0,
+    "failures_flagged": 0,
+    "good_flagged": 1,
+    "n_good": 237
+   }
+  },
+  "imperf_fresh / V3 hybrid": {
+   "old": {
+    "n": 112,
+    "reliable": 83,
+    "mean_score_reliable": 86.49,
+    "mean_score_unreliable": 3.58,
+    "reliable_lt50": 8,
+    "reliable_lt90": 21,
+    "failures_lt50": 36,
+    "failures_flagged": 28,
+    "good_flagged": 0,
+    "n_good": 62
+   },
+   "new": {
+    "n": 112,
+    "reliable": 71,
+    "mean_score_reliable": 94.63,
+    "mean_score_unreliable": 13.73,
+    "reliable_lt50": 1,
+    "reliable_lt90": 9,
+    "failures_lt50": 36,
+    "failures_flagged": 35,
+    "good_flagged": 0,
+    "n_good": 62
+   },
+   "by_group_new": {
+    "blur 1.0": {
+     "n": 8,
+     "reliable": 6,
+     "mean_score": 87.5
+    },
+    "blur 1.5": {
+     "n": 8,
+     "reliable": 0,
+     "mean_score": 46.2
+    },
+    "blur 2.5": {
+     "n": 8,
+     "reliable": 0,
+     "mean_score": 0.0
+    },
+    "contamination 0.5": {
+     "n": 8,
+     "reliable": 8,
+     "mean_score": 98.8
+    },
+    "drift 1": {
+     "n": 8,
+     "reliable": 8,
+     "mean_score": 97.5
+    },
+    "drift 3": {
+     "n": 8,
+     "reliable": 1,
+     "mean_score": 8.9
+    },
+    "drift 6": {
+     "n": 8,
+     "reliable": 0,
+     "mean_score": 0.0
+    },
+    "noise 0": {
+     "n": 8,
+     "reliable": 0,
+     "mean_score": 0.0
+    },
+    "readout 5": {
+     "n": 8,
+     "reliable": 8,
+     "mean_score": 98.1
+    },
+    "rotate 2": {
+     "n": 8,
+     "reliable": 8,
+     "mean_score": 95.5
+    },
+    "scale 0.02": {
+     "n": 8,
+     "reliable": 8,
+     "mean_score": 78.0
+    },
+    "shift 15": {
+     "n": 8,
+     "reliable": 8,
+     "mean_score": 100.0
+    },
+    "shift 3": {
+     "n": 8,
+     "reliable": 8,
+     "mean_score": 100.0
+    },
+    "shift 40": {
+     "n": 8,
+     "reliable": 8,
+     "mean_score": 99.8
+    }
+   }
+  },
+  "imperf_fresh / blind only (experimental-data route)": {
+   "old": {
+    "n": 112,
+    "reliable": 83,
+    "mean_score_reliable": 86.25,
+    "mean_score_unreliable": 3.58,
+    "reliable_lt50": 8,
+    "reliable_lt90": 21,
+    "failures_lt50": 36,
+    "failures_flagged": 28,
+    "good_flagged": 0,
+    "n_good": 62
+   },
+   "new": {
+    "n": 112,
+    "reliable": 71,
+    "mean_score_reliable": 94.36,
+    "mean_score_unreliable": 13.73,
+    "reliable_lt50": 1,
+    "reliable_lt90": 9,
+    "failures_lt50": 36,
+    "failures_flagged": 35,
+    "good_flagged": 0,
+    "n_good": 62
+   },
+   "by_group_new": {
+    "blur 1.0": {
+     "n": 8,
+     "reliable": 6,
+     "mean_score": 87.5
+    },
+    "blur 1.5": {
+     "n": 8,
+     "reliable": 0,
+     "mean_score": 46.2
+    },
+    "blur 2.5": {
+     "n": 8,
+     "reliable": 0,
+     "mean_score": 0.0
+    },
+    "contamination 0.5": {
+     "n": 8,
+     "reliable": 8,
+     "mean_score": 98.8
+    },
+    "drift 1": {
+     "n": 8,
+     "reliable": 8,
+     "mean_score": 97.5
+    },
+    "drift 3": {
+     "n": 8,
+     "reliable": 1,
+     "mean_score": 8.9
+    },
+    "drift 6": {
+     "n": 8,
+     "reliable": 0,
+     "mean_score": 0.0
+    },
+    "noise 0": {
+     "n": 8,
+     "reliable": 0,
+     "mean_score": 0.0
+    },
+    "readout 5": {
+     "n": 8,
+     "reliable": 8,
+     "mean_score": 98.1
+    },
+    "rotate 2": {
+     "n": 8,
+     "reliable": 8,
+     "mean_score": 95.5
+    },
+    "scale 0.02": {
+     "n": 8,
+     "reliable": 8,
+     "mean_score": 78.0
+    },
+    "shift 15": {
+     "n": 8,
+     "reliable": 8,
+     "mean_score": 99.4
+    },
+    "shift 3": {
+     "n": 8,
+     "reliable": 8,
+     "mean_score": 98.5
+    },
+    "shift 40": {
+     "n": 8,
+     "reliable": 8,
+     "mean_score": 99.5
+    }
+   }
+  },
+  "test / V3 hybrid": {
+   "old": {
+    "n": 240,
+    "reliable": 240,
+    "mean_score_reliable": 99.99,
+    "mean_score_unreliable": null,
+    "reliable_lt50": 0,
+    "reliable_lt90": 0,
+    "failures_lt50": 0,
+    "failures_flagged": 0,
+    "good_flagged": 0,
+    "n_good": 240
+   },
+   "new": {
+    "n": 240,
+    "reliable": 240,
+    "mean_score_reliable": 99.99,
+    "mean_score_unreliable": null,
+    "reliable_lt50": 0,
+    "reliable_lt90": 0,
+    "failures_lt50": 0,
+    "failures_flagged": 0,
+    "good_flagged": 0,
+    "n_good": 240
+   }
+  },
+  "test / blind only (experimental-data route)": {
+   "old": {
+    "n": 240,
+    "reliable": 240,
+    "mean_score_reliable": 99.1,
+    "mean_score_unreliable": null,
+    "reliable_lt50": 0,
+    "reliable_lt90": 2,
+    "failures_lt50": 0,
+    "failures_flagged": 0,
+    "good_flagged": 0,
+    "n_good": 238
+   },
+   "new": {
+    "n": 240,
+    "reliable": 240,
+    "mean_score_reliable": 99.1,
+    "mean_score_unreliable": null,
+    "reliable_lt50": 0,
+    "reliable_lt90": 2,
+    "failures_lt50": 0,
+    "failures_flagged": 0,
+    "good_flagged": 0,
+    "n_good": 238
+   }
+  }
+ }
+}
